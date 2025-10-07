@@ -4,7 +4,7 @@ let newbtn=document.querySelector("#newgame");
 let newcontainar=document.querySelector(".msg-containar");
 let msg=document.querySelector("#msg");
 
-//playerX playerO
+//playerX playerO tic tac toe game
 
 let turnO=true;
 
